@@ -1,6 +1,4 @@
-.now
-.cache
 public
-package.json
+dist
 node_modules
 package-lock.json
