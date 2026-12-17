@@ -1,15 +1,20 @@
-# Project Dependencies
-.cache
-node_modules
-yarn-error.log
+# Logs
+logs
+*.log
+npm-debug.log*
 
-# Build Directory
-/public
+# Dependencies
+node_modules/
 
-# macOS Artificats
-.DS_Store
+# Build outputs
+public/
+dist/
 
-# Deployment-specific Configs
-.now
+# Environment
 .env
-now.json
+.env.*
+
+# OS / Editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
