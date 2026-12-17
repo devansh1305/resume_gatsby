@@ -9,12 +9,12 @@ const AboutMe = () => {
     <section id="about-me" className="scroll-mt-16">
       <Heading icon={MdPerson} title="About Me" />
 
-      <div className="grid grid-cols-1 lg:grid-cols-6 gap-10 lg:gap-12 items-center">
-        <Reveal className="hidden md:flex lg:col-span-2 justify-center">
+      <div className="grid grid-cols-1 lg:grid-cols-6 gap-10 lg:gap-12 items-stretch">
+        <Reveal className="hidden md:flex lg:col-span-2">
           <img
             src={selfieBoyGif}
             alt="Animated avatar of Devansh"
-            className="w-40 lg:w-56 h-auto rounded-xl"
+            className="w-full max-w-sm lg:max-w-none mx-auto h-full object-cover rounded-xl"
           />
         </Reveal>
 

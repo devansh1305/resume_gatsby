@@ -1,5 +1,4 @@
 import { useState } from "react";
-import Social from "../components/Social";
 import { profile } from "../data/profile";
 import logoImg from "../images/logo.png";
 import photoImg from "../images/photo.png";
@@ -51,21 +50,6 @@ const Hero = () => {
           <h1 className="sr-only">
             {profile.name} — {profile.role}
           </h1>
-
-          <div className="mt-5 flex flex-wrap justify-center lg:justify-start gap-2">
-            {profile.tagline.map(item => (
-              <span
-                key={item}
-                className="rounded-full border border-neutral-300 dark:border-neutral-700/80 bg-neutral-100/80 dark:bg-neutral-800/60 px-3.5 py-1 text-xs sm:text-sm font-medium text-neutral-700 dark:text-neutral-200"
-              >
-                {item}
-              </span>
-            ))}
-          </div>
-
-          <div className="mt-6">
-            <Social />
-          </div>
         </div>
       </div>
     </section>

@@ -30,11 +30,6 @@ export const profile = {
   nickname: "Dave",
   role: "Senior Software Engineer",
   email: "devanshpanirwala@gmail.com",
-  tagline: [
-    "Senior Software Engineer at Allegion",
-    "M.S. in Computer Science, Georgia Tech",
-    "AWS Certified Developer",
-  ],
 };
 
 export const sections = [
@@ -90,11 +85,6 @@ export const workExperience = [
     logoDark: allegionDarkLogo,
     logoAlt: "Allegion logo",
     logoClassName: "h-7 w-auto object-contain",
-    highlights: [
-      "Engineered scalable manufacturing solutions using Azure, .NET Core (C#), and React with LLM orchestration and autonomous agent systems.",
-      "Built and deployed Node.js microservices for ERP integration alongside CI/CD pipelines and automated NUnit test suites to improve SLA compliance.",
-      "Refactored legacy ORMs and Python APIs with TCP/IP and MQTT to stream IoT events into InfluxDB, while leading architecture design and mentoring engineers.",
-    ],
   },
   {
     id: "dmi",
@@ -108,10 +98,6 @@ export const workExperience = [
     logoDark: dmiLogo,
     logoAlt: "DMI logo",
     logoClassName: "h-8 w-8 object-contain",
-    highlights: [
-      "Partnered with MVP Health Care and Eli Lilly to build cross-platform full-stack React and AWS applications serving over 500,000 monthly active users.",
-      "Built Node.js microservices on AWS, responsive analytics dashboards, PySpark ETL Glue jobs, and DynamoDB/Elasticsearch search capabilities.",
-    ],
   },
   {
     id: "purdue-ura",
@@ -125,10 +111,6 @@ export const workExperience = [
     logoDark: purdueWorkLogo,
     logoAlt: "Purdue University logo",
     logoClassName: "h-7 w-auto object-contain",
-    highlights: [
-      "Developed privacy-focused telemetry tools with differential privacy in Python and deployed Dockerized Django APIs and smart contract listeners via AWS CDK.",
-      "Architected a decentralized data-sharing proof-of-concept on a private Ethereum testnet and validated PyTorch 1D-CNN and LSTM models for malware classification.",
-    ],
   },
   {
     id: "itap-informatics",
@@ -142,10 +124,6 @@ export const workExperience = [
     logoDark: purdueWorkLogo,
     logoAlt: "Purdue University ITaP Informatics logo",
     logoClassName: "h-7 w-auto object-contain",
-    highlights: [
-      "Reworked LinkedIn API integrations, caching, and backend endpoints to improve application performance by 65%.",
-      "Built React UI views and ASP.NET C# MVC endpoints backed by PostgreSQL and SQL/LINQ ORM queries.",
-    ],
   },
   {
     id: "purdue-uta",
@@ -158,9 +136,6 @@ export const workExperience = [
     logoDark: purdueWorkLogo,
     logoAlt: "Purdue University logo",
     logoClassName: "h-7 w-auto object-contain",
-    highlights: [
-      "Mentored students on systems programming projects including custom Unix shells, Bash scripting, and memory allocation libraries.",
-    ],
   },
 ];
 

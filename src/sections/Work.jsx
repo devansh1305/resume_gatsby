@@ -74,15 +74,7 @@ const Work = () => {
                   <span className="font-medium">{item.location}</span>
                 </div>
 
-                {item.highlights && item.highlights.length > 0 && (
-                  <ul className="mt-2.5 space-y-1.5 text-xs leading-relaxed text-neutral-600 dark:text-neutral-400 list-disc pl-4">
-                    {item.highlights.map((highlight, idx) => (
-                      <li key={idx}>{highlight}</li>
-                    ))}
-                  </ul>
-                )}
-
-                <p className="text-xs mt-2.5 text-neutral-600 dark:text-neutral-400">
+                <p className="text-xs mt-2 text-neutral-600 dark:text-neutral-400">
                   <strong className="text-neutral-800 dark:text-neutral-200">
                     Specialized in:
                   </strong>{" "}
