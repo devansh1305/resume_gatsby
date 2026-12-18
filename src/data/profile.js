@@ -66,9 +66,9 @@ export const socialLinks = [
 export const aboutMeParagraphs = [
   "Hello there!",
   "I'm Devansh Panirwala (feel free to call me Dave), a Senior Software Engineer at Allegion, an AWS Certified Developer, and a Master of Science in Computer Science graduate from Georgia Tech (after earning my B.S. in Computer Science at Purdue University).",
-  "What drives me most in software engineering is designing resilient, scalable systems—from cloud-native microservices, DevOps pipelines, and IoT integrations to modern AI capabilities like LLM orchestration and autonomous agent workflows. Across manufacturing, healthcare, insurance, and university research, I enjoy working across the full stack while gravitating toward backend architecture, performance optimization, and security.",
+  "What drives me most in software engineering is designing resilient, scalable systems, from cloud-native microservices, DevOps pipelines, and IoT integrations to modern AI capabilities like LLM orchestration and autonomous agent workflows. Across manufacturing, healthcare, insurance, and university research, I enjoy working across the full stack while gravitating toward backend architecture, performance optimization, and security.",
   "What I love about software development is how layers of abstraction bring diverse technologies and people from all walks of life together toward a shared goal. I got into computer science to build practical, innovative solutions that genuinely improve people's lives.",
-  "Outside of work, I enjoy exchanging ideas with people from different backgrounds about current global challenges and how emerging technologies can help solve them. I also love cooking—it's my favorite way to unwind, and I still find it funny how closely following a good recipe resembles architecting clean software.",
+  "Outside of work, I enjoy exchanging ideas with people from different backgrounds about current global challenges and how emerging technologies can help solve them. I also love cooking. It's my favorite way to unwind, and I still find it funny how closely following a good recipe resembles architecting clean software.",
   "Feel free to reach out at devanshpanirwala@gmail.com if you'd like to connect or collaborate!",
 ];
 

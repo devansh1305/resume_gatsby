@@ -48,7 +48,7 @@ const Hero = () => {
           />
 
           <h1 className="sr-only">
-            {profile.name} — {profile.role}
+            {profile.name} | {profile.role}
           </h1>
         </div>
       </div>
